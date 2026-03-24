@@ -3,7 +3,7 @@
 	padding: 0;
 	border: 0;
 	font-size: 100%;
-	/* font: inherit; */
+	/* font: inherit; This will change the <em></em> styling to normal*/
 	vertical-align: baseline;
 }
 
@@ -58,4 +58,5 @@ p {
     font-size: 20px;
     font-weight: bold;
     text-align: center;
+    margin: 10px 0px;
 }
